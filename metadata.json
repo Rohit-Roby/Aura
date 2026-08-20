@@ -1,0 +1,6 @@
+{
+  "name": "Aesthetic Affiliate Storefront",
+  "description": "A clean, dark-themed Shopify-style storefront template optimized for Amazon affiliate products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
